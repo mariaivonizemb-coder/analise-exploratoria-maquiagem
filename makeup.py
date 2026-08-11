@@ -66,7 +66,7 @@ plt.xlabel('Tipo de Maquiagem')
 plt.ylabel('Quantidade')
 plt.show()
 
-plt.hist(precos, bins=10, edgecolor='pink')
+plt.hist(precos, bins=10, edgecolor='black')
 plt.title('Distribuição de Preços de Maquiagem')
 plt.xlabel('Preço (R$)')
 plt.ylabel('Quantidade de Produtos')
